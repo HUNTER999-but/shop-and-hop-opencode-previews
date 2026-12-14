@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHOP &amp; HOP — Concept Gallery</title>
+<style>
+:root{--bg:#08111F;--panel:#0F1D31;--line:rgba(125,211,252,.2);--ink:#EAF6FF;--muted:#9BB1C9;--cyan:#5DE6F5;--lime:#B7F76B;--gold:#F4C86A}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1360px;margin-inline:auto;padding:34px 24px 80px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;border-block-end:1px solid var(--line);padding-block-end:24px}
+.brand{font-weight:900;font-size:26px;letter-spacing:-.03em}.brand span{display:block;font:10px ui-monospace,monospace;letter-spacing:.22em;color:var(--cyan);margin-block-start:6px}
+.notice{font:11px/1.7 ui-monospace,monospace;color:var(--gold);border:1px solid var(--line);border-radius:10px;padding:10px 14px;max-width:480px}
+h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;margin:28px 0 8px}
+.sub{color:var(--muted);max-width:70ch;line-height:1.7;font-size:14px}
+.toolbar{display:flex;gap:8px;align-items:center;margin-block:28px 20px;flex-wrap:wrap}
+.toolbar b{font:10px ui-monospace,monospace;letter-spacing:.18em;color:var(--muted);margin-inline-end:6px}
+.toolbar button{border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--ink);padding:8px 14px;font-size:12px;font-weight:700}
+.toolbar button.on{background:var(--cyan);color:#05182A;border-color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.shot{aspect-ratio:16/10;background:#050E1D;overflow:hidden;border-block-end:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.num{font:10px ui-monospace,monospace;letter-spacing:.22em;color:var(--cyan)}
+.card h2{font-size:23px;letter-spacing:-.03em;margin:0}
+.card p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{font:10px ui-monospace,monospace;border:1px solid var(--line);border-radius:6px;padding:4px 7px;color:var(--muted)}
+.score{display:flex;align-items:baseline;gap:8px;margin-block-start:auto;padding-block-start:12px;border-block-start:1px solid var(--line)}
+.score b{font:800 38px ui-monospace,monospace;color:var(--lime);letter-spacing:-.05em}.score span{font:10px ui-monospace,monospace;letter-spacing:.14em;color:var(--muted)}
+.cta{display:flex;gap:8px;margin-block-start:12px;flex-wrap:wrap}
+.cta a{border-radius:9px;padding:10px 14px;font-size:12px;font-weight:800;background:var(--cyan);color:#05182A}
+.cta a.alt{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.cta a:hover{filter:brightness(1.12)}
+.sec{margin-block-start:64px}
+table{border-collapse:collapse;width:100%;font-size:13px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:12px 14px;border-block-end:1px solid var(--line);text-align:start;vertical-align:top}
+th{font:10px ui-monospace,monospace;letter-spacing:.14em;color:var(--muted);background:rgba(125,211,252,.05)}
+.note{font:11px/1.8 ui-monospace,monospace;color:var(--muted);border-inline-start:2px solid var(--cyan);padding-inline-start:14px;margin-block-start:22px}
+@media(max-width:700px){.wrap{padding:22px 14px 70px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">SHOP &amp; HOP — CONCEPT STUDIO<span>THREE INDEPENDENT PREVIEWS · PREVIEW ONLY</span></div>
+    <div class="notice">DESIGN DEMONSTRATION ONLY — not the official SHOP & HOP website. No live prices, no live affiliate links, no production connection.</div>
+  </header>
+  <h1>Three directions for the preferred starting point of Egyptian online shopping.</h1>
+  <p class="sub">Each concept is a complete, independently accessible interactive website with its own homepage, retailer discovery, catalogue, category navigation, search suggestions, filters, comparison, favourites, EGP budget finder, product and retailer detail pages, EN/AR switching with RTL, responsive layouts and accessibility support. Demonstration data is clearly labelled throughout.</p>
+  <div class="toolbar"><b>PREVIEW MODE</b><button id="desktop" class="on" type="button">Desktop 1440 × 900</button><button id="mobile" type="button">Mobile 390 × 844</button></div>
+  <section class="grid">
+    <article class="card">
+      <div class="shot"><img class="thumb" data-key="nexus" src="assets/nexus-desktop.png" alt="NEXUS concept desktop preview"></div>
+      <div class="card-body"><div class="num">CONCEPT 01 / INTELLIGENCE</div><h2>SHOP &amp; HOP NEXUS</h2><p>A shopping command centre. Intent-led search, destination signals, an EGP budget assistant and a precise comparison tray in a refined light/dark system.</p><div class="tags"><span>Command rail</span><span>Light + dark</span><span>Data-led</span></div><div class="score"><b>88</b><span>/ 100 · SELF-EVALUATION</span></div><div class="cta"><a href="../01-shop-hop-nexus/index.html">Open preview</a><a class="alt" href="../01-shop-hop-nexus/index.html#/browse">Direct: Browse</a></div></div>
+    </article>
+    <article class="card">
+      <div class="shot"><img class="thumb" data-key="district" src="assets/district-desktop.png" alt="DISTRICT concept desktop preview"></div>
+      <div class="card-body"><div class="num">CONCEPT 02 / IMMERSION</div><h2>SHOP &amp; HOP DISTRICT</h2><p>A digital shopping city. Metro navigation, district entrances, poster-scale typography and market streets that turn retailer discovery into exploration.</p><div class="tags"><span>Metro map</span><span>Bold identity</span><span>City metaphor</span></div><div class="score"><b>86</b><span>/ 100 · SELF-EVALUATION</span></div><div class="cta"><a href="../02-shop-hop-district/index.html">Open preview</a><a class="alt" href="../02-shop-hop-district/index.html#/retailers">Direct: City map</a></div></div>
+    </article>
+    <article class="card">
+      <div class="shot"><img class="thumb" data-key="signature" src="assets/signature-desktop.png" alt="SIGNATURE concept desktop preview"></div>
+      <div class="card-body"><div class="num">CONCEPT 03 / EDITORIAL</div><h2>SHOP &amp; HOP SIGNATURE</h2><p>A premium editorial destination. Serif storytelling, cinematic still lifes, asymmetric magazine grids and a calm, practical approach to everyday shopping.</p><div class="tags"><span>Editorial</span><span>Asymmetric</span><span>Cinematic</span></div><div class="score"><b>89</b><span>/ 100 · SELF-EVALUATION</span></div><div class="cta"><a href="../03-shop-hop-signature/index.html">Open preview</a><a class="alt" href="../03-shop-hop-signature/index.html#/compare">Direct: Compare</a></div></div>
+    </article>
+  </section>
+  <section class="sec">
+    <h2 style="font-size:26px;letter-spacing:-.03em">Side-by-side evaluation</h2>
+    <table>
+      <thead><tr><th>Dimension</th><th>NEXUS</th><th>DISTRICT</th><th>SIGNATURE</th></tr></thead>
+      <tbody>
+        <tr><td>Visual identity</td><td>Glass command grid, cyan/lime</td><td>Poster city, mustard/coral/teal</td><td>Serif editorial, gold/charcoal</td></tr>
+        <tr><td>Navigation</td><td>Left command rail + ⌘K palette</td><td>Metro line + district map</td><td>Minimal text links + search</td></tr>
+        <tr><td>Product presentation</td><td>Dense data rows and cards</td><td>Window-style bold cards</td><td>Magazine tiles and still lifes</td></tr>
+        <tr><td>Motion personality</td><td>Precise, micro-interaction led</td><td>Energetic, street-wipe inspired</td><td>Slow reveal, editorial restraint</td></tr>
+        <tr><td>Egypt market fit</td><td>Strong EGP budget tooling</td><td>Strong local destination metaphor</td><td>Strength in storytelling, less EGP tooling</td></tr>
+        <tr><td>Implementation complexity</td><td>Medium-high</td><td>High</td><td>Medium</td></tr>
+        <tr><td>Recommended use</td><td>Conversion-led homepage</td><td>Campaign / discovery experience</td><td>Brand flagship and retailer stories</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Recommended winner: SIGNATURE (89), for the strongest international brand impression. Recommended hybrid: Signature's editorial shell + Nexus's intent search and EGP budget assistant + District's district map for retailer discovery. See EVALUATION.md for the weighted breakdown.</p>
+  </section>
+  <section class="sec">
+    <h2 style="font-size:26px;letter-spacing:-.03em">Verification</h2>
+    <p class="sub">60 automated browser assertions passed across the three concepts (20 each): desktop 1440 × 900, tablet 768 × 1024 and mobile 390 × 844; EN/AR and RTL; image rendering; search, filters, comparison, favourites, budget finder, loading/empty/error states; affiliate interstitial; theme switching; mobile navigation; zero horizontal overflow; zero JavaScript errors.</p>
+    <div class="cta"><a class="alt" href="../TEST_REPORT.md">Test report</a><a class="alt" href="../RESEARCH.md">Research basis</a><a class="alt" href="../EVALUATION.md">Full evaluation</a><a class="alt" href="../PRESERVATION.md">Preservation evidence</a></div>
+  </section>
+</div>
+<script>
+(function(){
+  var d=document.getElementById('desktop'),m=document.getElementById('mobile');
+  function set(mode){
+    d.className=mode==='desktop'?'on':'';m.className=mode==='mobile'?'on':'';
+    document.querySelectorAll('.thumb').forEach(function(img){
+      img.src='assets/'+img.getAttribute('data-key')+'-'+mode+'.png';
+    });
+  }
+  d.addEventListener('click',function(){set('desktop')});
+  m.addEventListener('click',function(){set('mobile')});
+})();
+</script>
+</body>
+</html>
